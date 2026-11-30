@@ -1,0 +1,207 @@
+{
+  "motifs": [
+    {
+      "id": "circuit-chip",
+      "name": "芯片电路",
+      "tags": [
+        "technology",
+        "innovation"
+      ],
+      "description": "Rounded microchip with radiating circuit traces and terminal nodes.",
+      "anchor": "corner"
+    },
+    {
+      "id": "neural-network",
+      "name": "神经网络",
+      "tags": [
+        "ai",
+        "data",
+        "technology"
+      ],
+      "description": "Three-column network of nodes linked by fine mesh edges.",
+      "anchor": "corner"
+    },
+    {
+      "id": "sonar-rings",
+      "name": "声呐波纹",
+      "tags": [
+        "technology",
+        "data"
+      ],
+      "description": "Concentric quarter arcs radiating from a pulse point above wave ripples.",
+      "anchor": "corner"
+    },
+    {
+      "id": "gear-set",
+      "name": "齿轮组",
+      "tags": [
+        "industry",
+        "technology"
+      ],
+      "description": "Two meshing cogwheels of different size in profile line art.",
+      "anchor": "side"
+    },
+    {
+      "id": "sprout",
+      "name": "新芽",
+      "tags": [
+        "growth",
+        "nature",
+        "agriculture"
+      ],
+      "description": "Two-leaf seedling rising from soil inside a broken ring.",
+      "anchor": "center"
+    },
+    {
+      "id": "open-book",
+      "name": "摊开的书",
+      "tags": [
+        "education",
+        "culture"
+      ],
+      "description": "Open book with curved pages, centre spine and running-line rules.",
+      "anchor": "center"
+    },
+    {
+      "id": "mountain-sun",
+      "name": "山峦朝阳",
+      "tags": [
+        "nature",
+        "energy"
+      ],
+      "description": "Layered ridge lines with a rising sun and distant birds.",
+      "anchor": "side"
+    },
+    {
+      "id": "wave-lines",
+      "name": "海浪潮线",
+      "tags": [
+        "ocean",
+        "nature"
+      ],
+      "description": "Stacked flowing wave crests with a single spiral curl.",
+      "anchor": "side"
+    },
+    {
+      "id": "cloud-scroll",
+      "name": "祥云纹",
+      "tags": [
+        "culture",
+        "history"
+      ],
+      "description": "Traditional auspicious cloud with twin spiral scrolls.",
+      "anchor": "corner"
+    },
+    {
+      "id": "bridge-arch",
+      "name": "拱桥",
+      "tags": [
+        "city",
+        "transport"
+      ],
+      "description": "Arch bridge with spandrel posts spanning rippling water.",
+      "anchor": "side"
+    },
+    {
+      "id": "city-skyline",
+      "name": "城市天际线",
+      "tags": [
+        "city",
+        "industry"
+      ],
+      "description": "Row of tower outlines with antennas, domes and window rules.",
+      "anchor": "side"
+    },
+    {
+      "id": "wind-turbine",
+      "name": "风力发电机",
+      "tags": [
+        "energy",
+        "nature"
+      ],
+      "description": "Three-blade wind turbine on a tapered tower above ground.",
+      "anchor": "side"
+    },
+    {
+      "id": "solar-panel-array",
+      "name": "光伏阵列",
+      "tags": [
+        "energy",
+        "technology"
+      ],
+      "description": "Three tilted solar panels on posts beneath a rayed sun.",
+      "anchor": "corner"
+    },
+    {
+      "id": "wheat-ear",
+      "name": "麦穗",
+      "tags": [
+        "agriculture",
+        "growth"
+      ],
+      "description": "Single wheat ear of paired grains with long awns and base leaves.",
+      "anchor": "side"
+    },
+    {
+      "id": "ship-sail",
+      "name": "帆船",
+      "tags": [
+        "ocean",
+        "transport",
+        "history"
+      ],
+      "description": "Sailing boat with two billowing sails above gentle swell lines.",
+      "anchor": "side"
+    },
+    {
+      "id": "rocket-orbit",
+      "name": "火箭轨道",
+      "tags": [
+        "space",
+        "innovation"
+      ],
+      "description": "Rising rocket crossing an elliptical orbit with star marks.",
+      "anchor": "corner"
+    },
+    {
+      "id": "torch-flame",
+      "name": "火炬",
+      "tags": [
+        "culture",
+        "innovation"
+      ],
+      "description": "Banded torch with a layered flame and thin side glows.",
+      "anchor": "center"
+    },
+    {
+      "id": "laurel-wreath",
+      "name": "月桂环",
+      "tags": [
+        "community",
+        "growth"
+      ],
+      "description": "Two open laurel branches curving up into a wreath.",
+      "anchor": "center"
+    },
+    {
+      "id": "compass-rose",
+      "name": "罗盘玫瑰",
+      "tags": [
+        "transport",
+        "history"
+      ],
+      "description": "Eight-point compass rose inside two fine concentric rings.",
+      "anchor": "corner"
+    },
+    {
+      "id": "handshake-nodes",
+      "name": "携手节点",
+      "tags": [
+        "community",
+        "finance"
+      ],
+      "description": "Two linked rings with node dots and outward connectors.",
+      "anchor": "center"
+    }
+  ]
+}

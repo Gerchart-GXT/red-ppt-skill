@@ -1,0 +1,14 @@
+# 环境与依赖
+node_modules/
+
+# 构建与自检产物
+/out/
+*.log
+
+# 第三方原始模板：授权未确认，不入库（详见 NOTICE.md）
+/assets/source/
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+*:Zone.Identifier

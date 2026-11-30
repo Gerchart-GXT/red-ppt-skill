@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M158 205L300 162" stroke-width="2"/>
+  <path d="M158 205L300 254" stroke-width="2"/>
+  <path d="M158 205L300 346" stroke-width="2"/>
+  <path d="M158 205L300 438" stroke-width="2"/>
+  <path d="M158 300L300 162" stroke-width="2"/>
+  <path d="M158 300L300 254" stroke-width="2"/>
+  <path d="M158 300L300 346" stroke-width="2"/>
+  <path d="M158 300L300 438" stroke-width="2"/>
+  <path d="M158 395L300 162" stroke-width="2"/>
+  <path d="M158 395L300 254" stroke-width="2"/>
+  <path d="M158 395L300 346" stroke-width="2"/>
+  <path d="M158 395L300 438" stroke-width="2"/>
+  <path d="M300 162L442 205" stroke-width="2"/>
+  <path d="M300 162L442 300" stroke-width="2"/>
+  <path d="M300 162L442 395" stroke-width="2"/>
+  <path d="M300 254L442 205" stroke-width="2"/>
+  <path d="M300 254L442 300" stroke-width="2"/>
+  <path d="M300 254L442 395" stroke-width="2"/>
+  <path d="M300 346L442 205" stroke-width="2"/>
+  <path d="M300 346L442 300" stroke-width="2"/>
+  <path d="M300 346L442 395" stroke-width="2"/>
+  <path d="M300 438L442 205" stroke-width="2"/>
+  <path d="M300 438L442 300" stroke-width="2"/>
+  <path d="M300 438L442 395" stroke-width="2"/>
+  <circle cx="158" cy="205" r="15"/>
+  <circle cx="158" cy="300" r="15"/>
+  <circle cx="158" cy="395" r="15"/>
+  <circle cx="300" cy="254" r="15" fill="currentColor" fill-opacity=".12"/>
+  <circle cx="300" cy="346" r="15" fill="currentColor" fill-opacity=".12"/>
+  <circle cx="300" cy="162" r="15"/>
+  <circle cx="300" cy="438" r="15"/>
+  <circle cx="442" cy="205" r="15"/>
+  <circle cx="442" cy="300" r="15"/>
+  <circle cx="442" cy="395" r="15"/>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "name": "red-ppt-skill",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Content-agnostic red-frame paper-texture PPT skill: background + 35 diagram components + art-text + illustration slots",
+  "scripts": {
+    "prepare-components": "node scripts/prepare-components.mjs",
+    "make-docs": "node scripts/make-docs.mjs",
+    "build": "node scripts/build.mjs",
+    "qa": "node scripts/qa.mjs",
+    "test-assets": "node scripts/test-assets.mjs"
+  },
+  "dependencies": {
+    "@hyzyla/pdfium": "^3.0.0",
+    "@office-kit/pptx": "0.28.0",
+    "@office-kit/pptx-preview": "0.21.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "@xmldom/xmldom": "^0.9.12",
+    "fflate": "^0.8.2",
+    "sharp": "^0.34.0"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

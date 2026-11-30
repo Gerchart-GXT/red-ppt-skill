@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="300" cy="300" r="214" stroke-width="2"/>
+  <circle cx="300" cy="300" r="166" stroke-width="2"/>
+    <g transform="translate(300 300) rotate(45)"><path d="M0 -118L20 -54L-20 -54Z" stroke-width="2"/></g>
+  <g transform="translate(300 300) rotate(135)"><path d="M0 -118L20 -54L-20 -54Z" stroke-width="2"/></g>
+  <g transform="translate(300 300) rotate(225)"><path d="M0 -118L20 -54L-20 -54Z" stroke-width="2"/></g>
+  <g transform="translate(300 300) rotate(315)"><path d="M0 -118L20 -54L-20 -54Z" stroke-width="2"/></g>
+  <g transform="translate(300 300) rotate(0)"><path d="M0 -192L34 -54L-34 -54Z"/></g>
+  <g transform="translate(300 300) rotate(90)"><path d="M0 -192L34 -54L-34 -54Z"/></g>
+  <g transform="translate(300 300) rotate(180)"><path d="M0 -192L34 -54L-34 -54Z"/></g>
+  <g transform="translate(300 300) rotate(270)"><path d="M0 -192L34 -54L-34 -54Z"/></g>
+
+  <circle cx="300" cy="300" r="42"/>
+  <circle cx="300" cy="300" r="7" fill="currentColor" fill-opacity=".12"/>
+  <path d="M300 76v18M300 506v18M76 300h18M506 300h18" stroke-width="2"/>
+</svg>
